@@ -1,0 +1,171 @@
+<!-- Student name:     Nicholas Webb                  -->
+<!-- File name:		   survey.html			-->
+<!-- Date:             11/20/2024         -->
+
+
+<!-- Specify doctype as html in line 7.-->
+<!DOCTYPE html>
+
+<!-- Specify a language in line 10.-->
+<html lang="en">
+
+<!-- Start the head element in line 13. -->
+<head>
+
+	<!-- Character encoding declaration as a meta tags in line 16. -->
+	<meta charset="utf-8" />
+
+	<!-- Web page title element in line 19.-->
+	<title>Survey</title>
+	
+	<!-- Viewport meta tag for responsive design in line 22. -->
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	<!-- Meta tag description of the page with 1 or 2 sentences in line 25.-->
+    <meta name="description" content="Fill out the survey to share your feedback on the Fort Walton Beach attractions website. Your opinions will help improve the site for future visitors.">
+
+	<!-- External CSS file reference as a link tag in the line below.-->
+    <link href="css/final.css" rel="stylesheet" />
+    <script src="formsubmit.js"></script>
+
+<!-- Closing tag of the head element in the line below.-->
+</head>
+
+<!--The body element is a container that contains the page structural elements: header, nav, main, footer. -->
+<body>
+
+	<!-- Insert the opening tag of the header element in the next line. -->
+    <header>
+		<!-- Insert the heading1 element to display the title page in the line below. -->
+		<h1>Survey</h1>
+		
+		<!-- Navigation element with  4 links, the anchor elements to navigate between pages. Create the links as items of an unordered list. -->
+        <nav class="horizontal" role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-label="Home page">Home</a></li>
+                <li><a href="beaches.html" aria-label="Beaches page">Beaches</a></li>
+                <li><a href="shore.html" aria-label="Shore-side page">Shore-side</a></li>
+                <li><a href="survey.html" aria-label="Survey page">Survey</a></li>
+            </ul>
+        </nav>
+	<!-- Insert the closing tag of the header element in the next line. -->
+    </header>
+	
+	<!-- The opening main element. Start it in the next line. -->
+	<main>
+	
+		<!-- All page content that is displayed between the navigation element and the footer must be enclosed in the main element between its opening and closing tags. -->
+        <form id="survey" action="http://www.example.com/survey" method="post">
+            <fieldset id="custInfo">
+                <legend>Visitor's Information</legend>
+                <div class="formRow">
+                    <label for="name">Visitor's name *</label>
+                    <input name="visitorName" id="name" type="text" placeholder="Johnny Doe" required aria-required="true" />
+                </div>
+        
+                <div class="formRow">
+                    <label for="email">Visitor's email *</label>
+                    <input name="visitorEmail" id="email" type="email" placeholder="example@myemail.com" required aria-required="true" />
+                </div>
+        
+                <div class="formRow">
+                    <label for="tel">Visitor's telephone *</label>
+                    <input name="visitorTel" id="tel" type="tel" placeholder="(nnn) nnn-nnnn" pattern="^\(\d{3}\)\s?\d{3}[-\s]?\d{4}$" required aria-required="true" />
+                    <script>
+                        document.getElementById('tel').addEventListener('input', function(event) {
+                            // Allow only numbers, spaces, parentheses, and hyphens
+                            this.value = this.value.replace(/[^0-9\(\)\-\s]/g, '');
+                        });
+                    </script>
+                </div>
+                <div class="formRow">
+                    <label for="date">Date *</label>
+                    <input name="visitDate" id="date" type="date" required aria-required="true" />
+                </div>
+        
+                <div class="formRow">
+                    <label for="age">Age *</label>
+                    <div class="radio-group">
+                        <label>
+                            <input name="age" id="teens" value="-20" type="radio" required aria-required="true" />
+                            Younger than 20
+                        </label>
+                        <label>
+                            <input name="age" id="twenties" value="21-30" type="radio" required aria-required="true" />
+                            21 - 30 years
+                        </label>
+                        <label>
+                            <input name="age" id="thirties" value="31-40" type="radio" required aria-required="true" />
+                            31 - 40 years
+                        </label>
+                        <label>
+                            <input name="age" id="forties" value="41-50" type="radio" required aria-required="true" />
+                            41 - 50 years
+                        </label>
+                    </div>
+                </div>
+        
+                <div class="formRow">
+                    <label for="state">State *</label>
+                    <select name="state" id="state" required aria-required="true">
+                        <option value="">Select your state.</option>
+                        <!-- State options omitted for brevity -->
+                    </select>
+                </div>
+            </fieldset>
+        
+            <fieldset id="expInfo">
+                <legend>Survey</legend>
+                <div class="formRow">
+                    <label>Rate my site *</label>
+                    <input type="range" name="rateSite" min="1" max="5" required aria-required="true" />
+                </div>
+        
+                <div class="formRow">
+                    <label></label>
+                    <label>
+                        <input type="checkbox" name="recommendSite" id="recommendSite" />
+                        Can you recommend my site to your friends?
+                    </label>
+                </div>
+        
+                <div class="formRow">
+                    <label for="comments">Comments</label>
+                    <textarea name="comments" id="comments" placeholder="Leave comments here..." aria-label="Comments on the website"></textarea>
+                </div>
+            </fieldset>
+
+            <div id="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    
+	<!-- The closing main element. Enter it in the next line. -->
+	</main>
+   
+	<!-- The opening footer element. Start it in the next line. -->
+	<footer role="contentinfo">
+	
+		<!-- Enter 3 icons of social media that are links to the social media. -->
+        <div class="social-media" aria-label="Social media links">
+            <a href="https://facebook.com" aria-label="Visit our Facebook page"><img src="images/facebook.png" alt="Facebook icon" /></a>
+            <a href="https://twitter.com" aria-label="Visit our Twitter page"><img src="images/twitter.png" alt="Twitter icon" /></a>
+            <a href="https://youtube.com" aria-label="Visit our YouTube page"><img src="images/youtube.png" alt="YouTube icon" /></a>
+        </div>
+            
+        <div class="contact-info">
+            <address>
+                Fort Walton Beach Attractions<br />123 Highway 98, Fort Walton Beach Fl &nbsp; 32548<br />
+                <a href="tel:+15555554678" aria-label="Call Fort Walton Beach Attractions">(555) 555-4678</a><br />
+                <a href="mailto:sdnicholaswebb@student.rsu.edu" aria-label="Email Fort Walton Beach Attractions">sdnicholaswebb@student.rsu.edu</a><br />
+            </address>
+            <i>Last edited on November 24, 2024</i>
+        </div>
+	</footer>
+
+<!-- The closing tag of the body element. Enter it in the next line. -->
+</body>
+
+<!-- The closing tag of the html element. Enter it in the next line. -->
+</html>

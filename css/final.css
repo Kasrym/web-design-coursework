@@ -1,0 +1,400 @@
+/* ================================
+    Global Styles
+================================= */
+
+/* Set background color for the HTML element and set base font size */
+html {
+    background-color: #023f4c;
+    font-size: 18px;
+}
+
+/* Set up the body with flex layout, light background, and text color */
+body {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: #FEF3F7;
+    color: #023f4c;
+    margin: 20px auto;
+    padding: 0;
+    width: 90%;
+}
+
+/* ================================
+    Header Styling
+================================= */
+
+/* Style header element to have a full width, padding, and centered content */
+header {
+    width: 100%;
+    padding: 20px;
+    background-color: #01566b;
+    color: #02D9D9;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Style the main heading (h1) in the header */
+header h1 {
+    font-size: 3rem;
+    font-family: cursive;
+    margin: 0;
+    width: 100%;
+    padding-left: 20px;
+}
+
+/* Style secondary headings (h2) */
+h2 {
+    font-size: 1.5rem;
+    font-family: cursive;
+    width: 100%;
+}
+
+/* ================================
+    Navigation Styling
+================================= */
+
+/* Style for the horizontal navigation bar */
+nav.horizontal {
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+/* Style unordered list inside horizontal navigation */
+nav.horizontal ul {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+/* Style individual list items in the navigation */
+nav.horizontal li {
+    float: left;
+    list-style-type: none;
+    margin: 0 15px;
+}
+
+/* Style anchor links inside list items */
+nav.horizontal > ul li a {
+    display: block;
+    text-decoration: none;
+    color: #FEF3F7;
+    font-size: 1rem;
+}
+
+/* Hover effect for navigation links */
+nav.horizontal > ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Set color for visited links globally */
+a:visited {
+    color: purle;
+}
+
+/* Visited link style for navigation links */
+nav.horizontal > ul li a:visited {
+    color: #FFFA2F;
+}
+
+
+
+/* ================================
+    Main Content Styles
+================================= */
+
+/* Set up flexbox for the main content area */
+main {
+    display: flex;
+    flex-flow: row wrap;
+    padding: 20px;
+}
+
+/* Style for section elements inside main */
+section {
+    flex: 1 1 361px;
+}
+
+/* Style for aside elements inside main */
+aside {
+    flex: 1 1 120px;
+}
+
+/* ================================
+    Footer Styling
+================================= */
+
+/* Style for footer area with full width and centered content */
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #01566b;
+    color: #02D9D9;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+/* Styling for social media links within the footer */
+footer .social-media {
+    justify-content: space-around;
+    align-items: center;
+    width: 10%;
+}
+
+/* Styling for contact information within the footer */
+footer .contact-info {
+    width: 90%;
+    flex-direction: column;
+    text-align: left;
+}
+
+/* Align address content to the left */
+address {
+    width: 100%;
+    text-align: left;
+}
+
+/* Styling for images inside the footer (e.g., icons) */
+footer img {
+    margin-right: 15px;
+    width: 30px;
+    height: 30px;
+}
+
+/* Styling for footer links */
+footer a {
+    color: #FEF3F7;
+    text-decoration: none;
+}
+
+/* Hover effect for footer links */
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Styling for contact links inside the footer */
+footer .contact-info a {
+    margin: 0 0;
+}
+
+/* Styling for the map in the footer */
+.map {
+    width: 100%;
+    box-shadow: #01847e 15px 15px 20px;
+}
+
+/* ================================
+    Form Layout Styles
+================================= */
+
+/* Flexbox layout for each row in a form */
+div.formRow {
+    display: flex;
+    flex-flow: row wrap;
+    margin: 7px 0px;
+}
+
+/* Style for form elements inside a row */
+div.formRow > * {
+    flex: 1 1 150px;
+}
+
+/* Flexbox layout for the entire survey form */
+form#survey {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+/* Style for each fieldset in the form */
+form#survey > fieldset {
+    background: linear-gradient(to bottom right, #023f4c, #01566b);
+    color: white;
+    border-radius: 20px;
+    flex: 1 1 300px;
+    font-size: 0.85em;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Styling for the legend in the fieldset */
+legend {
+    background: linear-gradient(to bottom right, #023f4c, #01566b);
+    color: white;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+/* Styling for textarea fields */
+textarea {
+    margin-top: 10px;
+    height: 100px;
+    width: 95%;
+}
+
+/* Style for the radio button group */
+div.radio-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Styling for input element with id 'dineSpin' */
+div.formRow > input#dineSpin {
+    flex: 0 0 50px;
+}
+
+/* Styling for the buttons section in forms */
+div#buttons {
+    text-align: center;
+    width: 100%;
+}
+
+/* Styling for submit and reset buttons */
+input[type="submit"],
+input[type="reset"] {
+    font-size: 1.2em;
+    padding: 5px;
+    margin: 15px;
+}
+
+/* Styling for input, select, and textarea when focused */
+input:focus,
+select:focus,
+textarea:focus {
+    background-color: rgb(220, 255, 220);
+}
+
+/* Valid input focus styling */
+input#name:focus:valid,
+input#zip:focus:valid,
+input#phone:focus:valid,
+input#mail:focus:valid {
+    background: rgb(220, 255, 220) url(rb_valid.png) bottom right/contain no-repeat;
+}
+
+/* Invalid input focus styling */
+input#name:focus:invalid,
+input#zip:focus:invalid,
+input#phone:focus:invalid,
+input#mail:focus:invalid {
+    background: rgb(255, 232, 233) url(rb_invalid.png) bottom right/contain no-repeat;
+}
+
+/* ================================
+    General Text and Table Styling
+================================= */
+
+/* Margin for paragraph elements */
+p {
+    margin: 15px;
+}
+
+/* Table styling with a gradient background and dark borders */
+table {
+    width: 100%;
+    border: #01566b solid 10px;
+    background: linear-gradient(to bottom right, #023f4c, #01566b);
+    color: #FEF3F7;
+}
+
+/* Style for table rows */
+tr {
+    padding: 0;
+    margin: 0;
+}
+
+/* Style for table cells */
+td {
+    padding: 0;
+    margin: 0;
+}
+
+/* Styling for images inside table cells */
+table img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    box-shadow: #02D9D9 5px 5px 5px;
+    margin: 20px;
+}
+
+/* Styling for definition lists */
+dl {
+    padding: 5px;
+    margin: 10px;
+}
+
+/* Styling for definition terms in lists */
+dl dt {
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Additional margin style for definition terms */
+dl dt {
+    margin: 5px;
+}
+
+/* ================================
+    Media Queries for Mobile Devices
+================================= */
+
+/* For screens smaller than 768px (typically tablets and mobile devices) */
+@media (max-width: 768px) {
+
+    /* Adjust the layout of the navigation to stack vertically */
+    nav.horizontal ul {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+    }
+
+    nav.horizontal li {
+        margin: 5px 0;
+        text-align: center;
+    }
+
+    /* Stack footer contact info vertically */
+    footer .contact-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Adjust form layout for smaller screens */
+    form#survey > fieldset {
+        flex: 1 1 100%;
+        margin: 10px 0;
+    }
+
+    /* Adjust form row spacing */
+    div.formRow > * {
+        flex: 1 1 100%;
+    }
+}
+
+/* For smaller mobile devices (less than 480px) */
+@media (max-width: 480px) {
+
+    /* Reduce font size for headings and body text */
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    /* Adjust button sizes */
+    input[type="submit"],
+    input[type="reset"] {
+        font-size: 1em;
+    }
+}
